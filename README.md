@@ -57,7 +57,6 @@ flowchart TD
 
 The diagram represents the conceptual mission workflow. The system separates path planning, navigation, perception, mission coordination, and landing into independent components.
 
-For detailed implementation information, refer to [System Architecture](docs/ARCHITECTURE.md).
 
 ---
 
