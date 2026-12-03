@@ -226,8 +226,6 @@ mission_logs/
 
 These logs can help diagnose startup errors, sensor failures, safety pauses, and landing issues.
 
-For detailed setup and troubleshooting instructions, see [Run and Verify](docs/RUN_AND_VERIFY.md).
-
 ---
 
 ## Repository Structure
@@ -350,33 +348,6 @@ Simulation and experimental screenshots are available in the [report_screenshots
 Additional shared material: [Google Drive folder](https://drive.google.com/drive/u/2/folders/1ZUjfiT756j7ldSLUPDsR95FF4leTER9Q).
 
 The repository includes the Gazebo environment, navigation algorithms, vision model, landing controller, and launch scripts required to reproduce the simulation.
-
----
-
-## Testing and Verification
-
-The repository includes verification checks covering:
-
-- Source code validity.
-- Required file availability.
-- Internal file references.
-- Project configuration consistency.
-
-Verification results and known limitations are documented in [PROJECT_VERIFICATION.md](docs/PROJECT_VERIFICATION.md).
-
-Static verification does not guarantee successful end-to-end autonomous flight. The complete mission should be validated in a compatible ROS 2 and Gazebo environment.
-
----
-
-## Technical Documentation
-
-| Document | Description |
-|---|---|
-| [Architecture](docs/ARCHITECTURE.md) | System architecture, ROS 2 nodes, navigation, and landing |
-| [Run and Verify](docs/RUN_AND_VERIFY.md) | Installation, execution, and troubleshooting |
-| [Project Verification](docs/PROJECT_VERIFICATION.md) | Verification results and known limitations |
-| [Model Checksum](docs/WEIGHTS_SHA256.txt) | SHA-256 checksum of the ONNX model |
-| [Submission Guide](docs/SUBMISSION_GUIDE.md) | Demonstration instructions and important files |
 
 ---
 
