@@ -55,8 +55,6 @@ flowchart TD
     S --> T[Landing]
 ```
 
-The diagram represents the conceptual mission workflow. The system separates path planning, navigation, perception, mission coordination, and landing into independent components.
-
 
 ---
 
