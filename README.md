@@ -419,4 +419,4 @@ Third-party components and pretrained models remain subject to their respective 
 B.Tech — Computer Science and Engineering  
 Indian Institute of Information Technology Vadodara
 
-[GitHub](https://github.com/awnishkr)
+[GitHub](https://github.com/awnish1)
