@@ -57,7 +57,6 @@ flowchart TD
 
 The diagram represents the conceptual mission workflow. The system separates path planning, navigation, perception, mission coordination, and landing into independent components.
 
-For detailed implementation information, refer to [System Architecture](docs/ARCHITECTURE.md).
 
 ---
 
@@ -348,6 +347,8 @@ Using neural-network inference to detect a landing target and provide feedback f
 
 Simulation and experimental screenshots are available in the [report_screenshots](report_screenshots/) directory.
 
+Additional shared material: [Google Drive folder](https://drive.google.com/drive/u/2/folders/1ZUjfiT756j7ldSLUPDsR95FF4leTER9Q).
+
 The repository includes the Gazebo environment, navigation algorithms, vision model, landing controller, and launch scripts required to reproduce the simulation.
 
 ---
@@ -376,18 +377,6 @@ Static verification does not guarantee successful end-to-end autonomous flight. 
 | [Project Verification](docs/PROJECT_VERIFICATION.md) | Verification results and known limitations |
 | [Model Checksum](docs/WEIGHTS_SHA256.txt) | SHA-256 checksum of the ONNX model |
 | [Submission Guide](docs/SUBMISSION_GUIDE.md) | Demonstration instructions and important files |
-
----
-
-## Future Improvements
-
-- SLAM-based environment mapping.
-- Advanced trajectory planning and smoothing.
-- Improved obstacle avoidance in dynamic environments.
-- Multi-drone mission coordination.
-- Automated simulation benchmarking.
-- Landing accuracy and mission completion evaluation.
-- Hardware-in-the-loop testing.
 
 ---
 

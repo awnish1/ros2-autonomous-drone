@@ -44,7 +44,7 @@ class SensorSnapshot(Node):
         self.scan = msg
 
 
-# Collect live sensor measurements
+# Collecting live sensor measurements
 rclpy.init()
 node = SensorSnapshot()
 
@@ -82,6 +82,7 @@ yaw = math.atan2(
 print(f"Drone position: ({x:.2f}, {y:.2f})")
 
 # Read only the originally known walls
+
 world_file = Path(
     "src/drone_description/worlds/obstacle_world.sdf"
 )

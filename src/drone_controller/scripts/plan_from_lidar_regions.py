@@ -6,7 +6,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from functools import lru_cache
 
-ws = Path.home() / "drone_ws"
+ws = Path(__file__).resolve().parents[3]
 
 maps = ws / "maps"
 worlds = ws / "src/drone_description/worlds"
@@ -81,7 +81,6 @@ def segment_clearance(a, b, obstacles):
 
 
 # Plan recovery westward, away from the detected wall.
-# This is planning only: no flight commands.
 recovery = list(start)
 previous_clearance = clearance(recovery, boxes)
 
@@ -218,7 +217,8 @@ path.reverse()
 
 points = [to_xy(c) for c in path]
 
-# Simplify only where the entire segment is clear
+# Simplifying only where the entire segment is clear
+
 simplified = [points[0]]
 i = 0
 
@@ -236,7 +236,6 @@ while i < len(points)-1:
     i = j
 
 # Independent simulation verification.
-# Actual wall geometry is NOT used by A*.
 world = ET.parse(world_file).getroot().find("world")
 actual = []
 

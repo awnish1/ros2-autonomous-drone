@@ -1,27 +1,22 @@
-
-# ROS2_DRONE_GITIGNORE
-
-# ROS 2 generated files
+# ROS 2 build output and runtime logs
 build/
 install/
 log/
+mission_logs/
+demo_logs/
 
-# Python
+# Python environments and bytecode
+.venv/
+venv/
 __pycache__/
 *.pyc
 *.pyo
 .pytest_cache/
-.venv/
-venv/
 
-# Temporary files and backups
-*.tmp
-*.bak
-*.before_*
-*_backup.sdf
-*.swp
+# Generated camera inference output
+vision_landing_assets/live_detection.png
 
-# Secrets
+# Local configuration, credentials and backups
 .env
 .env.*
 !.env.example
@@ -29,36 +24,15 @@ venv/
 *.key
 id_rsa
 id_ed25519
+*.bak
+*.swp
+*.tmp
+*.before_*
+*_backup.*
 
-# OS and editor
+# Editor and simulator caches
 .DS_Store
-.vscode/
 .idea/
-
-# Gazebo cache
+.vscode/
 .gz/
 .gazebo/
-
-# ROS 2 build output
-build/
-install/
-log/
-
-# Python cache
-__pycache__/
-*.pyc
-
-# Backups
-*.before_*
-*_backup.sdf
-
-# Sensitive files
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-id_rsa
-id_ed25519
-
-demo_logs/
